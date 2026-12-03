@@ -10,6 +10,14 @@
   },
   "categories": ["turian:gameplay"],
   "keywords": ["tween", "easing", "animation", "game feel", "shake", "feedback", "spring", "juice"],
+  "presentation": {
+    "images": [
+      { "path": "cover.png", "caption": "Tweening: Tweens, easing, springs and game-feel effects" },
+      { "path": "screenshot-1.png", "caption": "Six cubes rising with Linear, InOutSine, OutBounce, InOutBack, OutElastic and InOutCubic easing" },
+      { "path": "screenshot-2.png", "caption": "The same cubes mid-tween, each at a different point of its curve" },
+      { "path": "screenshot-3.png", "caption": "Elastic overshoot lifts one cube while the others settle" }
+    ]
+  },
   "roles": {
     "source": "Brick~/Source",
     "tests": "Brick~/Tests",

@@ -2,6 +2,14 @@
 
 Enable `org.mass4.turian.tween` to use `Turian.Tweening`: tweens, sequences, easing and springs for nodes and any property, game-feel effects (shake, punch, squash and stretch, hit-stop, trauma shake) and a data-driven `FeedbackPlayer` that composes them without code. A running tween allocates nothing per frame.
 
+## Screenshots
+
+![Six cubes rising with different easings](Brick~/Presentation/screenshot-1.png)
+![The same cubes mid-tween](Brick~/Presentation/screenshot-2.png)
+![Elastic overshoot lifts one cube](Brick~/Presentation/screenshot-3.png)
+
+Video: [Six easings side by side](.github/media/easings.mp4)
+
 ## Tweens
 
 Start a tween from a node in a running game; setters chain:
