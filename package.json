@@ -1,6 +1,6 @@
 {
   "id": "org.mass4.turian.tween",
-  "version": "0.1.0",
+  "version": "1.1.1",
   "displayName": "Tweening",
   "description": "Allocation-free tweens, sequences, easing and springs, with game-feel effects (shake, punch, squash and stretch, hit-stop) and a data-driven feedback player.",
   "author": "MASS4",
